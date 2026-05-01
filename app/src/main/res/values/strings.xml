@@ -1,3 +1,27 @@
 <resources>
-    <string name="app_name">KotlinLab5</string>
+    <string name="app_name">Flight Search</string>
+    <string name="screen_title">Flight Search</string>
+    <string name="search_hint">Enter IATA code or airport name</string>
+    <string name="search_button">Search</string>
+    <string name="favorites_title">Favorite flights</string>
+    <string name="suggestions_title">Choose an airport</string>
+    <string name="flights_title">Flights from %1$s</string>
+    <string name="search_results_title">Search results</string>
+    <string name="error_title">Error</string>
+    <string name="favorites_empty_message">No favorite flights yet</string>
+    <string name="suggestions_empty_message">No airports found</string>
+    <string name="flights_empty_message">No flights found</string>
+    <string name="empty_message_placeholder">Nothing found</string>
+    <string name="remove_favorite">Remove</string>
+    <string name="favorite_button_content_description">Toggle favorite flight</string>
+    <string name="favorite_outline">&#9825;</string>
+    <string name="favorite_filled">&#9829;</string>
+    <string name="airport_not_found">Airport not found</string>
+    <string name="search_failed">Search failed</string>
+    <string name="favorites_update_failed">Could not update favorites</string>
+    <string name="favorite_remove_failed">Could not remove flight from favorites</string>
+    <string name="suggestions_load_failed">Could not load suggestions</string>
+    <string name="db_read_failed">Could not load flights</string>
+    <string name="favorites_load_failed">Could not load favorite flights</string>
+    <string name="restore_search_failed">Could not restore the last search</string>
 </resources>
